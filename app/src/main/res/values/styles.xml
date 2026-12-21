@@ -1,0 +1,22 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BolVani" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorPrimaryVariant">#6D28D9</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#A78BFA</item>
+        <item name="colorSecondaryVariant">#7C3AED</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:statusBarColor">#171326</item>
+        <item name="android:navigationBarColor">#171326</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#171326</item>
+
+    </style>
+
+</resources>
